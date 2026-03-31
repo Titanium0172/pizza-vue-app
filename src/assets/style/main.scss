@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  //font-family: Arial, sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  max-width: 1140px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+:root {
+  --font-main: "Manrope", sans-serif;
+  --font-alt: "Montserrat", sans-serif;
+  --font-decor: "Alex Brush", cursive;
+}
+
+body {
+  background: #210A01;
+  font-family: var(--font-main) sans-serif;
+}
+
+@mixin media($size) {
+  @media (max-width: #{$size}px) {
+    @content;
+  }
+}
